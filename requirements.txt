@@ -1,0 +1,7 @@
+easyocr
+torch
+torchvision
+jiwer
+pillow
+opencv-python
+numpy<2
